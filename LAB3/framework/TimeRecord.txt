@@ -1,0 +1,36 @@
+Case 1: BKDR linear
+Time: 18ms
+Case 1: BKDR biquadratic
+Time: 18ms
+Case 1: BKDR overflow
+Time: 18ms
+Case 1: sum linear
+Time: 36ms
+Case 1: sum biquadratic
+Time: 19ms
+Case 1: sum overflow
+Time: 29ms
+Case 2: BKDR linear
+Time: 1235ms
+Case 2: BKDR biquadratic
+Time: 1265ms
+Case 2: BKDR overflow
+Time: 13517ms
+Case 2: sum linear
+Time: 189417ms
+Case 2: sum biquadratic
+Time: 9000ms
+Case 2: sum overflow
+Time: 109875ms
+Case 3: BKDR linear
+Time: 1089ms
+Case 3: BKDR biquadratic
+Time: 1070ms
+Case 3: BKDR overflow
+Time: 15416ms
+Case 3: sum linear
+Time: 184121ms
+Case 3: sum biquadratic
+Time: 3703ms
+Case 3: sum overflow
+Time: 107974ms
